@@ -1,6 +1,6 @@
 # Gregory Kossinets
 
-I teach quantitative methods and AI at Columbia University (QMSS). Before that I spent ~15 years in tech as a researcher and eventually a data science director, at Google, Stitch Fix, and Meta. I think a lot about how to use AI responsibly in teaching, research, and creative work. Here I share tools and demos I've built: mostly small utilities and LLM applications for research, writing, and everyday life.
+I teach quantitative methods and AI at Columbia University (QMSS). Before that I spent ~15 years in tech as a researcher and eventually a data science director (at Google, Stitch Fix, and Meta). I think a lot about how to use AI responsibly in teaching, research, and creative work. Here I share tools and demos I've built (with Claude Code): mostly small utilities and LLM applications for research, writing, and everyday life.
 
 ## Selected projects
 
