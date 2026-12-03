@@ -8,9 +8,9 @@ I teach quantitative methods and AI at Columbia University (QMSS). Prior to this
 - **[story-analysis-skills](https://github.com/gkossinets/story-analysis-skills)**: Claude skills for scene-by-scene script analysis and printable scene cards.
 - **[brass-anchors](https://github.com/gkossinets/brass-anchors)**: a browser game that replaces news anchors' voices with a trombone following their pitch; can you still guess the language and the decade? ([play it](https://brass-anchors.pages.dev))
 - **[papertag](https://github.com/gkossinets/papertag)**: a Python tool that augments academic PDFs' metadata via Crossref and gives them Zotero-style filenames.
-- **[supernote-utils](https://github.com/gkossinets/supernote-utils)**: a CLI topl to transcribe handwritten notes (e.g. from a Supernote tablet) using vision LLMs, including local models for privacy.
+- **[supernote-utils](https://github.com/gkossinets/supernote-utils)**: a CLI tool to transcribe handwritten notes (e.g. from a Supernote tablet) using vision LLMs, including local models for privacy.
 - **[obsidian-clip-cleaner](https://github.com/gkossinets/obsidian-clip-cleaner)**: an Obsidian plugin that strips page chrome and other junk from web clippings while preserving the text.
-- **[mini-markers-instrument](https://github.com/gkossinets/mini-markers-instrument)**: two versions of the Mini-Markers Big Five personality questionnaire as single-file web apps. ([try it](https://gkossinets.github.io/mini-markers-instrument/))
+- **[mini-markers-instrument](https://github.com/gkossinets/mini-markers-instrument)**: a Mini-Markers Big Five personality questionnaire as a single-file web app. ([try it](https://gkossinets.github.io/mini-markers-instrument/))
 - **[longwave](https://github.com/gkossinets/longwave)**: internet radio on Sonos speakers without TuneIn (CLI and Android app).
 
 ## Elsewhere
